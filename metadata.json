@@ -1,0 +1,6 @@
+{
+  "name": "Google Maps AI",
+  "description": "An intelligent agent-based travel planning and road trip recommendation system powered by Gemini, Google Maps grounding, interactive routing, and PostgreSQL.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
