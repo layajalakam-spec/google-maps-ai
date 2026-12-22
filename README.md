@@ -4,10 +4,10 @@ An intelligent, agent-based travel planning and road trip recommendation web app
 
 ## Live Frontend URL
 
-- **Shared App URL:** [https://ais-pre-myyrcq27ivpsqtbv7ycqzo-286007117719.asia-east1.run.app](https://ais-pre-myyrcq27ivpsqtbv7ycqzo-286007117719.asia-east1.run.app)
-- **Development URL:** [https://ais-dev-myyrcq27ivpsqtbv7ycqzo-286007117719.asia-east1.run.app](https://ais-dev-myyrcq27ivpsqtbv7ycqzo-286007117719.asia-east1.run.app)
+- **Shared App URL (live after publishing):** [https://ais-pre-myyrcq27ivpsqtbv7ycqzo-286007117719.asia-east1.run.app](https://ais-pre-myyrcq27ivpsqtbv7ycqzo-286007117719.asia-east1.run.app)
+- **Development Preview URL (active during development):** [https://ais-dev-myyrcq27ivpsqtbv7ycqzo-286007117719.asia-east1.run.app](https://ais-dev-myyrcq27ivpsqtbv7ycqzo-286007117719.asia-east1.run.app)
 
-> **Tip:** Make sure the app is published using the Publish panel so the live link remains available publicly.
+> **Note:** The `ais-pre-*` link returns HTTP 404 until the app is published from the Publish panel. Once published, update or share the live URL provided by the Publish panel.
 
 ---
 
